@@ -17,9 +17,9 @@
     "bench": "npm run build && node bin/benchmarks/index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0",
-    "ignore": "^7.0.5",
-    "shell-quote": "^1.8.4",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "ignore": "^7.0.6",
+    "shell-quote": "^1.10.0",
     "yaml": "^2.5.0",
     "zod": "^4.4.3"
   },
